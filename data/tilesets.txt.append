@@ -2,7 +2,7 @@
 r1 {
     area_name "The Machine"
     area_label_frame 8
-    tile_graphics Tilecity
+    tile_graphics TileCityPast
     overlay_graphics Overlayscity
     background_graphics bgcity
     foreground_graphics none
@@ -24,5 +24,13 @@ r1 {
 	
 	3 {
 		decoration_1 Antenna
+	}
+	6 {
+		palette 53
+		decoration_1 Lamp2
+		art_alts [
+			[SkullFloater, Empty]
+			[Floater, Car]
+		]
 	}
 }
