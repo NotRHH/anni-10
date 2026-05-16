@@ -6,13 +6,13 @@ r1 {
     overlay_graphics Overlayscity
     background_graphics bgcity
     foreground_graphics none
-    fx_shader gravripples
     palette 52
     
     area_type normal
     
-    fx_shader_mid cloudripples
-    midfx_layer 2
+    midfx_layer 1
+    fx_shader reflectionripples
+    fx_shader_mid distortionparticles
     decoration_1 Lamp
 	decoration_2 Girder
 
