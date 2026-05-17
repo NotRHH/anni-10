@@ -4,7 +4,7 @@ r1 {
     area_label_frame 8
     tile_graphics TileCityPast
     overlay_graphics Overlayscity
-    background_graphics bgcity
+    background_graphics bgcitypast
     foreground_graphics none
     palette 52
     
@@ -32,5 +32,16 @@ r1 {
 			[SkullFloater, Empty]
 			[Floater, Car]
 		]
+	}
+	7 {
+		decoration_1 Wire
+		decoration_2 Wire2
+		art_alts [[ChainLink2, None] [OrbSmall, Insulator]]
+	}
+	8 {
+		decoration_1 Wire
+		tile_graphics Tileairship
+		overlay_graphics Overlaysairship
+		art_alts [[ChainLink2, None] [OrbSmall, Insulator]]
 	}
 }
