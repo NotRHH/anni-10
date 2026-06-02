@@ -28,10 +28,7 @@ r1 {
 	6 {
 		palette 53
 		decoration_1 Lamp2
-		art_alts [
-			[SkullFloater, Empty]
-			[Floater, Car]
-		]
+		art_alts [[SkullFloater, Empty] [Floater, Car]]
 	}
 	7 {
 		decoration_1 Wire
@@ -40,8 +37,8 @@ r1 {
 	}
 	8 {
 		decoration_1 Wire
-		tile_graphics Tileairship
-		overlay_graphics Overlaysairship
+		decoration_3 Fence
+		tile_particle_1 bubbles
 		art_alts [[ChainLink2, None] [OrbSmall, Insulator]]
 	}
 }
