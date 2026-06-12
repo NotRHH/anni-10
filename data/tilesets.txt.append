@@ -41,4 +41,13 @@ r1 {
 		tile_particle_1 bubbles
 		art_alts [[ChainLink2, None] [OrbSmall, Insulator]]
 	}
+	10 {
+		decoration_3 Fence
+		tile_particle_1 bubbles
+	}
+	11 {
+		npc_1 NPCB1
+		decoration_3 Fence
+		art_alts [[SkullFloater, Empty] [Floater, Car]]
+	}
 }
