@@ -19,7 +19,7 @@ r1 {
     tile_particle_1 spark2
     tile_particle_2 smoke
     
-    music [city.ogg, city.ogg]
+    music [city-intro.ogg, city-loop.ogg]
 	music_volume 4
     ambience wind.ogg
 	
