@@ -1,7 +1,7 @@
 
 r1 {
-    area_name "The Machine"
-    area_label_frame 8
+    area_name "Weal"
+    area_label_frame 17
     tile_graphics TileCityPast
     overlay_graphics Overlayscity
     background_graphics bgcitypast
@@ -46,6 +46,7 @@ r1 {
 	10 {
 		decoration_3 Fence
 		tile_particle_1 bubbles
+		art_alts [[CheepCheep, FishJumpy]]
 	}
 	11 {
 		npc_1 NPCB1
