@@ -1,0 +1,15 @@
+NPCWeal1 {
+    movieclip NPCB1
+    sound_id NPCBlob
+    text [
+        "NPCWeal1"
+    ]
+}
+
+NPCWeal2 {
+    movieclip NPC1
+    sound_id NPCBlob
+    text [
+        "NPCWeal2"
+    ]
+}

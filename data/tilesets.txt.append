@@ -32,6 +32,12 @@ r1 {
 		decoration_1 Lamp2
 		art_alts [[SkullFloater, Empty] [Floater, Car]]
 	}
+	6t {
+		decoration_1 Lamp2
+		decoration_2 Wire2
+		decoration_3 CarFront
+		art_alts [[SkullFloater, Empty] [Floater, Car] [ChainLink2, None] [OrbSmall, Insulator]]
+	}
 	7 {
 		decoration_1 Wire
 		decoration_2 Wire2
@@ -48,11 +54,57 @@ r1 {
 		tile_particle_1 bubbles
 		art_alts [[CheepCheep, FishJumpy]]
 	}
-	11 {
-		npc_1 NPCB1
+	10t {
 		decoration_3 Fence
-		art_alts [[SkullFloater, Empty] [Floater, Car]]
 	}
 }
 
+r1xu {
+    area_name "Weal"
+    area_label_frame 17
+    tile_graphics TileCityPast
+    overlay_graphics Overlayscity
+    background_graphics bgcitypast
+    foreground_graphics none
+    palette 52
+    
+    area_type normal
+    
+    midfx_layer 1
+    fx_shader reflectionripples
+    fx_shader_mid distortionparticles
+    
+    music [gymnopedies_intro.ogg, gymnopedies_loop.ogg]
+    ambience wind.ogg
+	
+	1 {
+		npc_1 NPCWeal1
+	}
+	2 {
+		npc_1 NPCWeal2
+	}
+}
 
+r1xd {
+    area_name "Weal"
+    area_label_frame 17
+    tile_graphics TileCityPast
+    overlay_graphics Overlayscity
+    background_graphics bgcitypast
+    foreground_graphics none
+    palette 52
+    
+    area_type normal
+    
+    midfx_layer 1
+    fx_shader reflectionripples
+    fx_shader_mid distortionparticles
+    
+    music [hmk_secret_intro.ogg, hmk_secret_loop.ogg]
+	1 {
+		tile_particle_1 waterfall
+		tile_particle_2 waterfall_splash
+		tile_particle_3 bubbles
+		art_alts [[ChainLink2, None] [OrbSmall, Insulator]]
+	}
+}
