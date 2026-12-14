@@ -20,7 +20,7 @@ r1 {
     tile_particle_2 smoke
     
     music [city-intro.ogg, city-loop.ogg]
-	music_volume 4
+	music_volume 3
     ambience wind.ogg
 	
 	3 {
@@ -56,6 +56,16 @@ r1 {
 	}
 	10t {
 		decoration_3 Fence
+	}
+	test {
+		background_graphics bgcitypast_moving
+		decoration_1 Train
+		decoration_2 Rails
+		ambience train.ogg
+		ambience_volume 3
+		art_alts [[ChainLink2, None] [OrbSmall, Insulator]]
+		
+		global_particle_1 cloudwind_heavy_east
 	}
 }
 
